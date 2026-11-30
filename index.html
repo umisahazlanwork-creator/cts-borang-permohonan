@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Permohonan Jawatan | CTS Production Sdn Bhd</title>
+<style>
+:root{--red:#a71930;--gold:#f4c542;--ink:#202124;--muted:#667085;--line:#d8dce3;--bg:#f5f6f8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+header{background:linear-gradient(120deg,#94172b,#c72c35);color:white;padding:28px 18px}
+.head{max-width:1050px;margin:auto}h1{margin:0 0 7px;font-size:clamp(24px,4vw,34px)}header p{margin:0;opacity:.92}
+main{max-width:1050px;margin:22px auto;padding:0 14px 50px}
+.notice{background:#fff8dd;border:1px solid #f0d46b;border-radius:10px;padding:13px 15px;font-size:14px;line-height:1.5;margin-bottom:18px}
+section{background:white;border:1px solid #e4e7ec;border-radius:12px;margin:14px 0;padding:20px;box-shadow:0 2px 8px #10182808}
+h2{font-size:18px;margin:0 0 16px;padding-bottom:10px;border-bottom:2px solid var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}.wide{grid-column:1/-1}
+label{font-size:13px;font-weight:700;color:#344054}
+input,select,textarea{width:100%;font:inherit;font-size:14px;padding:11px 10px;border:1px solid #cfd4dc;border-radius:7px;background:white;color:#202124}
+textarea{min-height:75px;resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid #f4c542;outline-offset:1px}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;min-width:690px}th,td{border:1px solid var(--line);padding:7px;text-align:left;font-size:12px}th{background:#f0f1f4}td input,td select{padding:8px 6px;border:0;border-radius:0;min-width:85px}
+.table-wrap{overflow-x:auto}.sub{font-size:12px;color:var(--muted);margin-top:-8px;margin-bottom:12px}
+.checkrow{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.checkrow label{font-weight:400;display:flex;align-items:center;gap:6px}.checkrow input{width:auto}
+.actions{display:flex;flex-wrap:wrap;gap:10px;position:sticky;bottom:0;background:#ffffffed;padding:13px;border:1px solid #e4e7ec;border-radius:12px;backdrop-filter:blur(8px)}
+button{border:0;border-radius:8px;padding:12px 17px;font-weight:700;cursor:pointer;font-size:14px}.primary{background:var(--red);color:white}.secondary{background:#f4c542;color:#222}.plain{background:#eef0f3;color:#222}
+.small{font-size:12px;color:var(--muted);line-height:1.5}.required{color:#b42318}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}section{padding:15px}.actions button{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<header><div class="head"><h1>Borang Permohonan Jawatan</h1><p>CTS Production Sdn Bhd · Application for Employment Form</p></div></header>
+<main>
+<div class="notice"><b>Sila ambil perhatian:</b> Semua soalan perlu dijawab. Jika tidak berkaitan, tulis “TIADA”. Selepas lengkap, tekan <b>Muat Turun PDF</b>. Anda boleh menghantar PDF tersebut kepada pihak pengambilan melalui WhatsApp atau e-mel.</div>
+<form id="appForm">
+<section><h2>1. Butir-butir Diri / Personal Details</h2><div class="grid">
+<div class="field wide"><label>Jawatan dipohon / Position applied for <span class="required">*</span></label><input name="position" required></div>
+<div class="field wide"><label>Nama penuh (huruf besar, gariskan nama keluarga) / Full name <span class="required">*</span></label><input name="fullName" required></div>
+<div class="field wide"><label>Alamat rumah / Home address</label><textarea name="homeAddress"></textarea></div>
+<div class="field wide"><label>Alamat kampung / Hometown address</label><textarea name="hometownAddress"></textarea></div>
+<div class="field"><label>No. telefon rumah</label><input name="homePhone"></div><div class="field"><label>No. telefon bimbit <span class="required">*</span></label><input name="mobile" required></div>
+<div class="field"><label>E-mel</label><input type="email" name="email"></div><div class="field"><label>No. KP baru / New IC No.</label><input name="newIC"></div>
+<div class="field"><label>No. KP lama / Old IC No.</label><input name="oldIC"></div><div class="field"><label>No. PCB / Income Tax</label><input name="tax"></div>
+<div class="field"><label>Tarikh & tempat lahir</label><input name="birth" placeholder="Tarikh, tempat"></div><div class="field"><label>Umur / Age</label><input name="age"></div>
+<div class="field"><label>Jantina / Sex</label><select name="sex"><option value="">Pilih</option><option>Lelaki / Male</option><option>Perempuan / Female</option></select></div>
+<div class="field"><label>Kewarganegaraan / Nationality</label><input name="nationality"></div>
+<div class="field"><label>Bangsa / Race</label><input name="race"></div><div class="field"><label>Agama / Religion</label><input name="religion"></div>
+<div class="field"><label>Taraf perkahwinan / Marital status</label><select name="marital"><option value="">Pilih</option><option>Bujang</option><option>Berkahwin</option><option>Bercerai</option><option>Balu / Duda</option></select></div>
+<div class="field"><label>No. KWSP / EPF No.</label><input name="epf"></div><div class="field"><label>No. PERKESO / SOCSO No.</label><input name="socso"></div>
+<div class="field"><label>Jangkaan gaji / Expected salary (RM)</label><input name="expectedSalary"></div>
+</div></section>
+<section><h2>2. Ahli Keluarga Terdekat / Immediate Family Members</h2><p class="sub">Masukkan nama, umur, hubungan, pekerjaan dan nama pejabat.</p><div class="table-wrap"><table data-table="family"><thead><tr><th>Nama</th><th>Umur</th><th>Hubungan</th><th>Pekerjaan</th><th>Nama pejabat</th></tr></thead><tbody></tbody></table></div><button type="button" class="plain" onclick="addRow('family',5)">+ Tambah ahli keluarga</button>
+<h3>Untuk dihubungi semasa kecemasan / Emergency contact</h3><div class="grid">
+<div class="field"><label>Nama</label><input name="emergencyName"></div><div class="field"><label>Hubungan</label><input name="emergencyRelation"></div>
+<div class="field wide"><label>Alamat</label><textarea name="emergencyAddress"></textarea></div>
+<div class="field"><label>Pekerjaan</label><input name="emergencyOccupation"></div><div class="field"><label>No. telefon</label><input name="emergencyPhone"></div>
+</div></section>
+<section><h2>3. Pengalaman Pekerjaan / Employment History</h2><p class="sub">Mulakan dengan majikan sekarang atau yang terkini.</p><div class="table-wrap"><table data-table="jobs"><thead><tr><th>Tarikh dari</th><th>Tarikh hingga</th><th>Nama majikan</th><th>Jenis perniagaan</th><th>Jawatan</th><th>Gaji mula (RM)</th><th>Gaji akhir (RM)</th><th>Sebab berhenti</th></tr></thead><tbody></tbody></table></div><button type="button" class="plain" onclick="addRow('jobs',8)">+ Tambah pengalaman kerja</button>
+<div class="grid" style="margin-top:16px"><div class="field"><label>Majikan sekarang tahu permohonan ini?</label><select name="employerKnows"><option value="">Pilih</option><option>Ya</option><option>Tidak</option></select></div><div class="field"><label>Bila boleh mula bertugas?</label><input name="startDate"></div></div></section>
+<section><h2>4. Pelajaran / Education</h2><div class="table-wrap"><table data-table="education"><thead><tr><th>Jenis sekolah</th><th>Nama sekolah / institusi</th><th>Tempat</th><th>Tahun dari</th><th>Tahun hingga</th><th>Bil. tahun</th><th>Darjah / sijil / diploma / ijazah</th></tr></thead><tbody></tbody></table></div><button type="button" class="plain" onclick="addRow('education',7)">+ Tambah pendidikan</button>
+<div class="grid" style="margin-top:16px"><div class="field wide"><label>Kursus latihan khas (dengan tarikh)</label><textarea name="training"></textarea></div><div class="field wide"><label>Keahlian persatuan / Membership</label><textarea name="membership"></textarea></div></div>
+<h3>Bahasa / Dialek dan tahap penguasaan</h3><div class="table-wrap"><table data-table="languages"><thead><tr><th>Bahasa / dialek</th><th>Bertutur</th><th>Membaca</th><th>Menulis</th></tr></thead><tbody></tbody></table></div><button type="button" class="plain" onclick="addRow('languages',4)">+ Tambah bahasa</button><div class="field" style="margin-top:14px"><label>Kegemaran / Hobi</label><textarea name="hobbies"></textarea></div></section>
+<section><h2>5. Kesihatan dan Fizikal / Health and Physical</h2><p class="sub">Pilih Ya atau Tidak. Jika Ya, nyatakan butiran yang berkaitan.</p>
+<div id="healthFields" class="grid"></div></section>
+<section><h2>6. Perkara Am / Miscellaneous</h2><div id="miscFields" class="grid"></div></section>
+<section><h2>7. Rujukan / References</h2><p class="sub">Sila masukkan individu yang boleh memberi rujukan mengenai anda.</p><div class="table-wrap"><table data-table="references"><thead><tr><th>Nama pemberi rujukan</th><th>Pekerjaan</th><th>Alamat</th><th>No. telefon</th></tr></thead><tbody></tbody></table></div><button type="button" class="plain" onclick="addRow('references',4)">+ Tambah rujukan</button></section>
+<section><h2>8. Pengakuan / Declaration</h2><p class="small">Saya mengaku bahawa maklumat yang diberikan adalah benar sepanjang pengetahuan saya. Saya faham permohonan ini tertakluk kepada kelulusan pemeriksaan kesihatan dan syarat majikan. Maklumat palsu atau tidak tepat boleh menyebabkan permohonan atau kontrak pekerjaan terbatal.</p><div class="grid"><div class="field"><label>Tarikh</label><input type="date" name="declarationDate"></div><div class="field"><label>Nama penuh sebagai tandatangan</label><input name="signatureName"></div></div><p class="small">Nota: Sediakan salinan sijil akademik dan profesional yang berkaitan jika diminta.</p></section>
+</form>
+<div class="actions"><button class="primary" type="button" onclick="downloadPDF()">Muat Turun Borang PDF</button><button class="secondary" type="button" onclick="sendWhatsApp()">Hantar melalui WhatsApp</button><button class="plain" type="button" onclick="window.print()">Cetak borang</button><button class="plain" type="button" onclick="document.getElementById('appForm').reset()">Kosongkan borang</button></div>
+<p class="small">Privasi: Maklumat yang diisi kekal dalam pelayar pengguna sehingga mereka memuat turun atau menghantarnya. Untuk menghantar PDF, pengguna perlu melampirkan fail PDF yang dimuat turun dalam WhatsApp atau e-mel.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+<script>
+const health = [
+["physical","Adakah anda mempunyai kecacatan fizikal? / Physical impairment"],
+["hospital","Pernah dimasukkan ke hospital untuk rawatan dalam masa lima tahun lepas? / Hospitalisation in past 5 years"],
+["longTerm","Adakah anda mempunyai penyakit yang memerlukan rawatan berpanjangan (contoh: diabetes, penyakit buah pinggang, tekanan darah tinggi)? / Long-term medical condition"],
+["pregnant","Adakah anda mengandung ketika ini? (pemohon wanita sahaja) / Pregnant at present"],
+["drugs","Pernah mengambil atau menagih dadah? / Drug use or addiction"]
+];
+const misc = [
+["license","Adakah anda mempunyai lesen memandu? / Driving licence"],
+["vehicle","Adakah anda mempunyai kenderaan? / Own a vehicle"],
+["previous","Pernah bekerja di syarikat ini atau cawangan? / Previously employed by this company"],
+["relative","Adakah anda mempunyai saudara-mara yang bekerja di syarikat ini? / Relative working here"],
+["dismissed","Pernah dipecat atau digantung dari mana-mana jawatan? / Dismissed or suspended"],
+["convicted","Pernah dijatuhkan hukuman (contoh kesalahan jalan raya atau jenayah)? / Convicted"],
+["business","Adakah anda mempunyai perniagaan sampingan? / Part-time business"],
+["travel","Bersedia untuk perjalanan dinas semasa bertugas? / Willing to travel on duty"]
+];
+function yesNoField(id,label,extra='') {
+ return `<div class="field wide"><label>${label}</label><div class="checkrow"><label><input type="radio" name="${id}" value="Ya"> Ya</label><label><input type="radio" name="${id}" value="Tidak"> Tidak</label></div><input name="${id}_details" placeholder="${extra||'Jika Ya, sila jelaskan / If yes, give details'}"></div>`;
+}
+document.getElementById('healthFields').innerHTML=health.map(x=>yesNoField(...x)).join('');
+document.getElementById('miscFields').innerHTML=misc.map(x=>yesNoField(...x)).join('')+
+'<div class="field"><label>Tahun diperoleh lesen</label><input name="licenseYear"></div><div class="field"><label>Kelas lesen</label><input name="licenseClass"></div>';
+const columns={family:["Nama","Umur","Hubungan","Pekerjaan","Nama pejabat"],jobs:["Tarikh dari","Tarikh hingga","Nama majikan","Jenis perniagaan","Jawatan","Gaji mula","Gaji akhir","Sebab berhenti"],education:["Jenis sekolah","Nama sekolah / institusi","Tempat","Tahun dari","Tahun hingga","Bil. tahun","Kelayakan"],languages:["Bahasa / dialek","Bertutur","Membaca","Menulis"],references:["Nama","Pekerjaan","Alamat","No. telefon"]};
+function addRow(key,n){const body=document.querySelector(`[data-table="${key}"] tbody`);const tr=document.createElement('tr');for(let i=0;i<n;i++){const td=document.createElement('td');const input=document.createElement('input');input.type='text';input.setAttribute('aria-label',columns[key][i]);td.appendChild(input);tr.appendChild(td)}body.appendChild(tr)}
+Object.keys(columns).forEach(k=>{let count=k==='family'?4:k==='jobs'?3:k==='education'?4:k==='languages'?3:2;for(let i=0;i<count;i++)addRow(k,columns[k].length)});
+function val(name){const el=document.querySelector(`[name="${CSS.escape(name)}"]`);if(!el)return '';if(el.type==='radio'){const r=document.querySelector(`[name="${CSS.escape(name)}"]:checked`);return r?r.value:''}return el.value||''}
+function collect(){const out=[];document.querySelectorAll('#appForm input[name],#appForm select[name],#appForm textarea[name]').forEach(el=>{if(el.type==='radio'||el.type==='checkbox')return;if(el.value.trim())out.push([el.closest('.field')?.querySelector('label')?.innerText||el.name,el.value.trim()])});document.querySelectorAll('#appForm input[type=radio]:checked').forEach(el=>{out.push([el.name,el.value])});return out}
+function tableData(key){return [...document.querySelectorAll(`[data-table="${key}"] tbody tr`)].map(tr=>[...tr.querySelectorAll('input')].map(i=>i.value.trim())).filter(row=>row.some(Boolean))}
+async function downloadPDF(){
+ const form=document.getElementById('appForm');if(!form.reportValidity())return;
+ if(!window.jspdf){alert('Sambungan PDF belum tersedia. Sila cuba semula dengan internet.');return}
+ const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});let y=17;
+ function title(t){if(y>260){doc.addPage();y=17}doc.setFont('helvetica','bold');doc.setFontSize(13);doc.text(t,14,y);y+=4;doc.setDrawColor(244,197,66);doc.setLineWidth(1);doc.line(14,y,196,y);y+=6}
+ function kv(items){doc.autoTable({startY:y,body:items,theme:'grid',styles:{fontSize:8,cellPadding:2,overflow:'linebreak'},columnStyles:{0:{cellWidth:65},1:{cellWidth:115}},margin:{left:14,right:14}});y=doc.lastAutoTable.finalY+7}
+ function tab(key,headers){const rows=tableData(key);if(!rows.length)return;if(y>245){doc.addPage();y=17}doc.autoTable({startY:y,head:[headers],body:rows,theme:'grid',styles:{fontSize:7,cellPadding:2,overflow:'linebreak'},headStyles:{fillColor:[167,25,48]},margin:{left:14,right:14}});y=doc.lastAutoTable.finalY+7}
+ doc.setFont('helvetica','bold');doc.setFontSize(17);doc.setTextColor(167,25,48);doc.text('BORANG PERMOHONAN JAWATAN',14,y);y+=7;doc.setFontSize(9);doc.setTextColor(70);doc.text('APPLICATION FOR EMPLOYMENT FORM',14,y);y+=10;
+ title('1. BUTIR-BUTIR DIRI / PERSONAL DETAILS');kv(collect().filter(x=>!['emergencyName','emergencyRelation','emergencyAddress','emergencyOccupation','emergencyPhone'].includes(x[0])&&!x[0].includes('_details')));
+ title('2. AHLI KELUARGA TERDEKAT / IMMEDIATE FAMILY');tab('family',columns.family);kv([['Nama kecemasan',val('emergencyName')],['Hubungan',val('emergencyRelation')],['Alamat',val('emergencyAddress')],['Pekerjaan',val('emergencyOccupation')],['Telefon',val('emergencyPhone')]]);
+ title('3. PENGALAMAN PEKERJAAN / EMPLOYMENT HISTORY');tab('jobs',columns.jobs);kv([['Majikan tahu permohonan?',val('employerKnows')],['Boleh mula bertugas',val('startDate')]]);
+ title('4. PELAJARAN / EDUCATION');tab('education',columns.education);kv([['Kursus latihan',val('training')],['Keahlian persatuan',val('membership')]]);tab('languages',columns.languages);kv([['Hobi',val('hobbies')]]);
+ title('5. KESIHATAN DAN FIZIKAL / HEALTH AND PHYSICAL');kv(health.flatMap(x=>[[x[1],val(x[0])],[x[1]+' : Butiran',val(x[0]+'_details')]]).filter(x=>x[1]));
+ title('6. PERKARA AM / MISCELLANEOUS');kv(misc.flatMap(x=>[[x[1],val(x[0])],[x[1]+' : Butiran',val(x[0]+'_details')]]).concat([['Tahun lesen',val('licenseYear')],['Kelas lesen',val('licenseClass')]]).filter(x=>x[1]));
+ title('7. RUJUKAN / REFERENCES');tab('references',columns.references);
+ title('8. PENGAKUAN / DECLARATION');kv([['Tarikh',val('declarationDate')],['Nama sebagai tandatangan',val('signatureName')],['Jawatan dipohon',val('position')],['Nama pemohon',val('fullName')]]);
+ const pages=doc.getNumberOfPages();for(let p=1;p<=pages;p++){doc.setPage(p);doc.setFontSize(8);doc.setTextColor(110);doc.text(`Borang Permohonan Jawatan | Halaman ${p}/${pages}`,196,289,{align:'right'})}
+ const name=(val('fullName')||'Pemohon').replace(/[^a-z0-9_-]/gi,'_');doc.save(`Permohonan_Jawatan_${name}.pdf`);
+}
+function sendWhatsApp(){
+ const form=document.getElementById('appForm');
+ if(!form.reportValidity()) return;
+ // Generate the PDF locally, then open a pre-addressed WhatsApp chat.
+ // WhatsApp web links cannot attach a locally generated file automatically.
+ downloadPDF();
+ const phone='60143640701';
+ const message='Assalamualaikum, saya ingin menghantar borang permohonan jawatan untuk CTS Production Sdn Bhd. Saya akan lampirkan fail PDF borang yang telah saya lengkapkan.';
+ const url='https://wa.me/'+phone+'?text='+encodeURIComponent(message);
+ window.open(url,'_blank','noopener,noreferrer');
+ alert('PDF sedang dimuat turun. WhatsApp akan dibuka kepada CTS Production Sdn Bhd. Dalam chat WhatsApp, tekan ikon lampiran dan pilih fail PDF yang baru dimuat turun sebelum tekan Hantar.');
+}
+</script>
+</body></html>
