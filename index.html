@@ -24,6 +24,36 @@ table{width:100%;border-collapse:collapse;margin:8px 0 12px;min-width:690px}th,t
 button{border:0;border-radius:8px;padding:12px 17px;font-weight:700;cursor:pointer;font-size:14px}.primary{background:var(--red);color:white}.secondary{background:#f4c542;color:#222}.plain{background:#eef0f3;color:#222}
 .small{font-size:12px;color:var(--muted);line-height:1.5}.required{color:#b42318}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}section{padding:15px}.actions button{flex:1 1 100%}}
+/* Print layout: A4, clean monochrome, no web-only controls */
+@page{size:A4 portrait;margin:12mm 12mm 15mm}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;box-shadow:none!important;text-shadow:none!important}
+  html,body{width:100%!important;background:#fff!important;color:#111!important;font-size:10pt!important}
+  header{background:#fff!important;color:#111!important;padding:0 0 8mm!important;border-bottom:2px solid #111!important}
+  .head,main{max-width:none!important;width:100%!important;margin:0!important;padding:0!important}
+  header h1{font-size:18pt!important;margin:0 0 2mm!important;color:#111!important}
+  header p{font-size:9pt!important;color:#333!important;opacity:1!important}
+  .notice,.actions,button,.small.privacy{display:none!important}
+  section{background:#fff!important;border:0!important;border-radius:0!important;margin:0 0 6mm!important;padding:0!important;break-inside:auto;page-break-inside:auto}
+  h2{font-size:11pt!important;color:#111!important;border-bottom:1px solid #555!important;padding:0 0 2mm!important;margin:0 0 3mm!important;break-after:avoid;page-break-after:avoid}
+  h3{font-size:10pt!important;break-after:avoid;page-break-after:avoid}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:3mm 5mm!important}
+  .field{gap:1mm!important;break-inside:avoid;page-break-inside:avoid}
+  label{font-size:8pt!important;color:#222!important}
+  input,select,textarea{font-size:9pt!important;color:#111!important;background:#fff!important;border:0!important;border-bottom:1px solid #888!important;border-radius:0!important;padding:1.5mm 0!important;min-height:6mm!important}
+  textarea{min-height:10mm!important;resize:none!important}
+  .checkrow{gap:5mm!important}
+  .table-wrap{overflow:visible!important;width:100%!important}
+  table{width:100%!important;min-width:0!important;table-layout:fixed!important;border-collapse:collapse!important;margin:2mm 0 3mm!important}
+  th,td{font-size:7pt!important;padding:1.5mm!important;border:1px solid #777!important;overflow-wrap:anywhere!important;word-break:normal!important}
+  th{background:#eee!important;color:#111!important}
+  td input,td select{font-size:7pt!important;min-width:0!important;width:100%!important;padding:1mm 0!important}
+  .sub{font-size:8pt!important;color:#333!important;margin:0 0 2mm!important}
+  #healthFields,#miscFields{gap:3mm 5mm!important}
+  .required{color:#111!important}
+  form{margin:0!important}
+  button{display:none!important}
+}
 </style>
 </head>
 <body>
@@ -103,7 +133,7 @@ async function downloadPDF(){
  const form=document.getElementById('appForm');if(!form.reportValidity())return;
  if(!window.jspdf){alert('Sambungan PDF belum tersedia. Sila cuba semula dengan internet.');return}
  const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});let y=17;
- function title(t){if(y>260){doc.addPage();y=17}doc.setFont('helvetica','bold');doc.setFontSize(13);doc.text(t,14,y);y+=4;doc.setDrawColor(244,197,66);doc.setLineWidth(1);doc.line(14,y,196,y);y+=6}
+ function title(t){if(y>250){doc.addPage();y=17}doc.setFont('helvetica','bold');doc.setFontSize(13);doc.text(t,14,y);y+=4;doc.setDrawColor(244,197,66);doc.setLineWidth(1);doc.line(14,y,196,y);y+=6}
  function kv(items){doc.autoTable({startY:y,body:items,theme:'grid',styles:{fontSize:8,cellPadding:2,overflow:'linebreak'},columnStyles:{0:{cellWidth:65},1:{cellWidth:115}},margin:{left:14,right:14}});y=doc.lastAutoTable.finalY+7}
  function tab(key,headers){const rows=tableData(key);if(!rows.length)return;if(y>245){doc.addPage();y=17}doc.autoTable({startY:y,head:[headers],body:rows,theme:'grid',styles:{fontSize:7,cellPadding:2,overflow:'linebreak'},headStyles:{fillColor:[167,25,48]},margin:{left:14,right:14}});y=doc.lastAutoTable.finalY+7}
  doc.setFont('helvetica','bold');doc.setFontSize(17);doc.setTextColor(167,25,48);doc.text('BORANG PERMOHONAN JAWATAN',14,y);y+=7;doc.setFontSize(9);doc.setTextColor(70);doc.text('APPLICATION FOR EMPLOYMENT FORM',14,y);y+=10;
